@@ -1,0 +1,17 @@
+{
+  "number": 520,
+  "name": "garment-quality-scorecard",
+  "title": "Garment Quality Scorecard",
+  "niche": "production defect investigation by batch",
+  "target_user": "manufacturing teams",
+  "primary_skill": "Python quality analytics",
+  "secondary_skills": "Scorecard, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "combine evidence into an explainable readiness or health score for production defect investigation by batch.",
+  "input_data": "metric records",
+  "expected_output": "scorecard with component breakdown",
+  "uniqueness": "Domain garment-quality addresses production defect investigation by batch; workflow scorecard uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 52,
+  "workflow_index": 10
+}
